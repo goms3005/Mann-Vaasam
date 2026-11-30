@@ -6,6 +6,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Cantora+One&display=swap');
 /* Inter Font Link */
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/* Niramit Font Link */
+@import url('https://fonts.googleapis.com/css2?family=Niramit:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
 
 
 
@@ -22,8 +25,9 @@
 }
 /* Overall Container */
 .container {
-    min-height: 1000px;
+    min-height: 1000vh;
     /* background-color: antiquewhite; */
+    background-color: white;
 }
 /************************* Navigation Bar ***************************/
 nav{
@@ -137,7 +141,7 @@ nav{
     min-height: 100vh;
 }
 .home-txt{
-    background-image: url("veg-image.jpg");
+    background-image: url("image.jpg");
     background-size: cover;
     position: relative;
     background-position:center;
@@ -203,6 +207,44 @@ nav{
     border: 2px solid #23EB04;
     background-color:rgb(123, 165, 82);
 }
+/****************************** Explore Categories ****************************/
+.categories{
+    margin-top: 20px;
+    background-image:url(bg-img.png);
+    background-size: cover;
+    background-color: #E2FFC9;
+    max-height: 70vh;
+    padding: 50px 0px;
+}
+.EC-txt{
+    text-align: center;
+    color: #6D3501;
+    font-size: 40px;
+    font-family: "Tiro Bangla", serif;
+}
+.categories-name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    /* background-color: #EB8704; */
+    gap: 30px;
+    padding-top: 30px;
+}
+.categories-name img{
+    height: 220px;
+    width: 220px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+.categories-name .names{
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+    font-family: "Niramit", sans-serif;
+}
+
 /************************************ Tablet Responsive ****************************************/
 @media only screen and (min-width:601px) and (max-width:900px) {
     .full-nav{
