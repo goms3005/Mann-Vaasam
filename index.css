@@ -213,8 +213,8 @@ nav{
     background-image:url(bg-img.png);
     background-size: cover;
     background-color: #E2FFC9;
-    max-height: 70vh;
-    padding: 50px 0px;
+    min-height: auto;
+    padding: 50px 20px;
 }
 .EC-txt{
     text-align: center;
@@ -236,6 +236,7 @@ nav{
     width: 220px;
     border-radius: 50%;
     border: 1px solid black;
+    object-fit: cover;
 }
 .categories-name .names{
     font-size: 25px;
@@ -244,7 +245,14 @@ nav{
     padding: 20px;
     font-family: "Niramit", sans-serif;
 }
+.categories-name > div{
+    cursor: pointer;
+    transition: 0.3s;
+}
 
+.categories-name > div:hover{
+    transform: scale(1.05);
+}
 /************************************ Tablet Responsive ****************************************/
 @media only screen and (min-width:601px) and (max-width:900px) {
     .full-nav{
@@ -321,11 +329,14 @@ nav{
     width: 86px;
 }
 /*************************************** Tablet Home Section ************************************/
+.home-section{
+    min-height: auto;
+}
 .home-txt{
     background-image: url("tab-img.jpg");
     background-repeat: no-repeat;
-    min-height: 90vh;
-    padding: 0px 30px;
+    min-height: auto;
+    padding: 60px 30px;
     justify-content: center;
 }
 .home-txt::before{
@@ -373,6 +384,32 @@ nav{
 }
 .btn :nth-child(2){
     padding: 8px 10px;
+}
+/****************************** Tablet Explore Categories ****************************/
+.categories{
+    padding: 50px 0px 20px 0px;
+}
+.EC-txt{
+    font-size: 25px;
+}
+.categories-name{
+    flex-wrap: wrap;
+    /* background-color: #EB8704; */
+    column-gap: 40px;
+    row-gap: 10px;
+    padding: 30px 20px;
+}
+.categories-name > div{
+    flex: 0 0 25%;
+    text-align: center;
+}
+.categories-name img{
+    height: 160px;
+    width: 160px;
+}
+.categories-name .names{
+    font-size: 18px;
+    padding: 10px;
 }
 }
 /***************************************** MOBILE Responsive *************************************/
@@ -438,8 +475,7 @@ nav{
     background-image: url("tab-img.jpg");
     background-repeat: no-repeat;
     background-position: center top;
-    min-height: 85vh;
-    padding: 0px 30px;
+    padding: 60px 30px;
     justify-content: center;
 }
 .home-txt::before{
@@ -487,5 +523,28 @@ nav{
 }
 .btn :nth-child(2){
     padding: 8px 10px;
+}
+/****************************** Mobile Explore Categories ****************************/
+.categories{
+    padding: 50px 0px 10px 0px;
+}
+.EC-txt{
+    font-size: 22px;
+}
+.categories-name{
+    column-gap: 30px;
+    row-gap: 20px;
+}
+.categories-name img{
+    height: 120px;
+    width: 120px;
+}
+.categories-name .names{
+    font-size: 15px;
+    padding: 20px;
+}
+.categories-name > div{
+    flex: 0 0 40%;
+    text-align: center;
 }
 }
