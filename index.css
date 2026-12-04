@@ -8,6 +8,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 /* Niramit Font Link */
 @import url('https://fonts.googleapis.com/css2?family=Niramit:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+/* Tiro Devanagari Sanskrit Font Link */
+@import url('https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap');
 
 
 
@@ -252,6 +254,60 @@ nav{
 
 .categories-name > div:hover{
     transform: scale(1.05);
+}
+/*************************************** Product section **************************************/
+.product-section{
+    background-image: url("bg-img-2.png");
+    background-size: cover;
+    background-color:#FFF5E9;
+    min-height: auto;
+    margin-top: 20px;
+    padding: 50px 20px;
+}
+.overall-product{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.product-txt{
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.product-txt :first-child{
+    font-size: 20px;
+    color: #F27F13;
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    letter-spacing: 1%;
+}
+.product-txt :nth-child(2){
+    font-size: 40px;
+    font-family: "Tiro Devanagari Sanskrit", serif;
+    color: #6D3501;
+}
+.product-txt :last-child{
+    font-size: 22px;
+    width: 715px;
+    letter-spacing: 5%;
+}
+.vegies{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.vegies .veg-box{
+    width: 290px;
+    height: 573px;
+    border-radius: 15px;
+    border: 2px solid #F27F13;
+    background-color: white;
 }
 /************************************ Tablet Responsive ****************************************/
 @media only screen and (min-width:601px) and (max-width:900px) {
