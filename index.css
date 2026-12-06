@@ -331,7 +331,7 @@ nav{
     overflow: hidden;
 }
 .outer-box p{
-    border-top-left-radius: 20px;
+    border-top-left-radius: 13px;
     font-family: var(--inter-font);
     background-color: #F27F13;
     display: inline;
@@ -340,9 +340,6 @@ nav{
     font-style: Bold;
     font-size: 18px;
     padding: 3px 12px;
-    position: absolute;
-    top: 0;
-    left: 0;
 }
 .outer-box i{
     font-size: 25px;
@@ -449,6 +446,87 @@ nav{
     border-bottom: 2px solid black;
     margin: auto;
     padding-top: 5px;
+}
+/************************************* 300px to 900px ***************************************/
+@media only screen and (min-width:300px) and (max-width:900px) {
+.product-txt :last-child{
+    font-size: 15px;
+    max-width: 415px;
+    width: 100%;
+}
+.vegies .veg-box{
+    width: 219.93px;
+    /* height: 407.81px; */
+    padding: 20px 0px;
+    height: auto;
+}
+.vegies .outer-box{
+    height: 183.42px;
+    width: 196.63px;
+}
+.outer-box p{
+    border-top-left-radius: 13px;
+    font-size: 13.99px;
+    padding: 3px 12px;
+}
+.outer-box i{
+    font-size: 17px;
+    right: 8%;
+    top: 5px;
+}
+.outer-box img{
+    width: 180px;
+    height: 115px;
+    margin-top: 40px;
+    margin-left: 5px;
+}
+.veg-name-txt{
+    min-width: 180px;
+    margin-top: 10px;
+}
+.veg-name-txt :first-child{
+    font-size: 14px;
+}
+.veg-name-txt :nth-child(2){
+    font-size: 19px;
+}
+.icon-time{
+    gap: 2px;
+    left: 28%;
+}
+.icon-time i{
+    height: 11px;
+    width: 11px;
+    font-size: 7px;
+}
+.icon-time p{
+    font-weight: 400;
+    font-style: regular;
+    font-size: 10px;
+}
+.select-price{
+    margin-top: 10px;
+    gap: 10px;
+}
+.select-price select{
+    width: 180px;
+    padding: 3px 11px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.select-price p{
+    font-size: 19px;
+}
+.veg-box button{
+    border-radius: 7px;
+    font-size: 15px;
+    min-width: 180px;
+    padding: 7px 0px;
+    margin-top: 10px;
+}
+.product-section .line{
+    width: 70px;
+}
 }
 /************************************ Tablet Responsive ****************************************/
 @media only screen and (min-width:601px) and (max-width:900px) {
@@ -609,10 +687,6 @@ nav{
     padding: 10px;
 }
 /**************************** Tablet Product Section  *****************************8*/
-.product-section{
-    margin-top: 20px;
-    padding: 50px 20px;
-}
 .overall-product{
     gap: 20px;
 }
@@ -625,89 +699,12 @@ nav{
 .product-txt :nth-child(2){
     font-size: 25px;
 }
-.product-txt :last-child{
-    font-size: 15px;
-    max-width: 415px;
-    width: 100%;
-}
 .vegies{
      grid-template-columns: auto auto;
-}
-.vegies .veg-box{
-    width: 219.93px;
-    height: 407.81px;
-    padding: 20px 0px;
-}
-.vegies .outer-box{
-    height: 183.42px;
-    width: 196.63px;
-}
-.outer-box p{
-    border-top-left-radius: 20px;
-    font-size: 13.99px;
-    padding: 3px 12px;
-}
-.outer-box i{
-    font-size: 17px;
-    right: 8%;
-    top: 5px;
-}
-.outer-box img{
-    width: 180px;
-    height: 115px;
-    margin-top: 40px;
-    margin-left: 5px;
-}
-.veg-name-txt{
-    min-width: 180px;
-    margin-top: 10px;
-}
-.veg-name-txt :first-child{
-    font-size: 14px;
-}
-.veg-name-txt :nth-child(2){
-    font-size: 19px;
-}
-.icon-time{
-    gap: 2px;
-    left: 28%;
-}
-.icon-time i{
-    height: 11px;
-    width: 11px;
-    font-size: 7px;
-}
-.icon-time p{
-    font-weight: 400;
-    font-style: regular;
-    font-size: 10px;
-}
-.select-price{
-    margin-top: 10px;
-    gap: 10px;
-}
-.select-price select{
-    width: 180px;
-    padding: 3px 11px;
-    border-radius: 5px;
-    font-size: 14px;
-}
-.select-price p{
-    font-size: 19px;
-}
-.veg-box button{
-    border-radius: 7px;
-    font-size: 15px;
-    min-width: 180px;
-    padding: 7px 0px;
-    margin-top: 10px;
 }
 .product-section .explore-more{
     font-size: 20px;
     padding-top: 40px;
-}
-.product-section .line{
-    width: 70px;
 }
 }
 /***************************************** MOBILE Responsive *************************************/
@@ -844,5 +841,25 @@ nav{
 .categories-name > div{
     flex: 0 0 40%;
     text-align: center;
+}
+/************************************** Mobile Product Section ************************************/
+.overall-product{
+    gap: 30px;
+}
+.product-txt{
+    gap: 10px;
+}
+.product-txt :first-child{
+    font-size: 13px;
+}
+.product-txt :nth-child(2){
+    font-size: 22px;
+}
+.vegies{
+     grid-template-columns: auto;
+}
+.product-section .explore-more{
+    font-size: 17px;
+    padding-top: 40px;
 }
 }
