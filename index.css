@@ -1,6 +1,7 @@
 
 /* Krona One Font Link */
 @import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+/* Tiro Bangla */
 @import url('https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&display=swap');
 /* Cantora One Font Link */
 @import url('https://fonts.googleapis.com/css2?family=Cantora+One&display=swap');
@@ -24,12 +25,16 @@
 /* Variables */
 :root {
     --color: #6D3501;
+    --white-color: white;
+    --inter-font: "Inter", sans-serif;
 }
 /* Overall Container */
 .container {
-    min-height: 1000vh;
+    min-height: auto;
     /* background-color: antiquewhite; */
-    background-color: white;
+    background-color: var(--white-color);
+    overflow-x: hidden;
+  width: 100%;
 }
 /************************* Navigation Bar ***************************/
 nav{
@@ -55,7 +60,7 @@ nav{
     display: block;
 }
 .mann-txt-1{
-    color: white;
+    color: var(--white-color);
     font-family: "Krona One", sans-serif;
     background-color: var(--color);
     border-radius: 15px;
@@ -90,22 +95,22 @@ nav{
 #search{
     width: 100%;
     border-radius: 10px;
-    border: 2px solid white;
+    border: 2px solid var(--white-color);
     background-color: #EB8704;
     outline: none;
     padding: 8px 10px 8px 35px;
-    color: white;
+    color: var(--white-color);
 }
 /* serach icon */
 .search-icon {
     position: absolute;
     left: 10px;
-    color: white;
+    color: var(--white-color);
     top: 50%;
     transform: translateY(-50%);
 }
 #search::placeholder{
-    color: white;
+    color: var(--white-color);
     opacity: 0.8; 
 }
 /* menubar */
@@ -129,7 +134,7 @@ nav{
 /* login-button */
 .login-button{
     font-family: "Tiro Bangla", serif;
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 10px;
     cursor: pointer;
     font-size: 18px;
@@ -155,7 +160,7 @@ nav{
     padding: 80px 60px;
 }
 .natural p{
-    color: white;
+    color: var(--white-color);
     background-color: #F27F13;
     font-size: 16px;
     border-radius: 25px;
@@ -165,7 +170,7 @@ nav{
     font-weight: 400;
 }
 .home-txt .title{
-    color: white;
+    color: var(--white-color);
     display: flex;
     flex-direction: column;
     gap: 30px;
@@ -176,13 +181,13 @@ nav{
 }
 .home-txt .sub-heading{
     font-size: 30px;
-    font-family: "Inter", sans-serif;
+    font-family: var(--inter-font);
     font-weight: 500;
     padding-top: 30px;
 }
 .home-txt .des{
     font-size: 27px;
-    font-family: "Inter", sans-serif;
+    font-family: var(--inter-font);
     /* background-color: #6D3501; */
     max-width: 700px;
     width: 100%;
@@ -195,7 +200,7 @@ nav{
     align-items: center;
 }
 .btn button{
-    color: white;
+    color: var(--white-color);
     border-radius: 25px;
     font-size: 22px;
 }
@@ -271,7 +276,7 @@ nav{
 }
 .product-txt{
     text-align: center;
-    font-family: "Inter", sans-serif;
+    font-family: var(--inter-font);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -280,7 +285,7 @@ nav{
 .product-txt :first-child{
     font-size: 20px;
     color: #F27F13;
-    font-family: Inter;
+    font-family: var(--inter-font);
     font-weight: 600;
     font-style: Semi Bold;
     letter-spacing: 1%;
@@ -292,23 +297,27 @@ nav{
 }
 .product-txt :last-child{
     font-size: 22px;
-    width: 715px;
+    max-width: 715px;
+    width: 100%;
     letter-spacing: 5%;
 }
 .vegies{
     display: grid;
-    grid-template-columns: auto auto auto auto;
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1250px;
+    margin: auto;
     justify-content: center;
     align-items: center;
     gap: 40px;
 }
 .vegies .veg-box{
-    width: 290px;
-    height: 573px;
+    width: 100%;
+    max-width: 290px;
+    height: 570px;
     border-radius: 15px;
     border: 2px solid #F27F13;
-    background-color: white;
-    padding-top: 20px;
+    background-color: var(--white-color);
+    padding: 30px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -318,30 +327,128 @@ nav{
     width: 253px;
     border: 1px solid #EB8704;
     border-radius: 20px;
-    padding-top: 3px;
+    position: relative;
+    overflow: hidden;
 }
 .outer-box p{
     border-top-left-radius: 20px;
-    font-family: "Inter", sans-serif;
+    font-family: var(--inter-font);
     background-color: #F27F13;
     display: inline;
-    color: white;
+    color: var(--white-color);
     font-weight: 700;
     font-style: Bold;
     font-size: 18px;
     padding: 3px 12px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.outer-box i{
+    font-size: 25px;
+    position: absolute;
+    right: 10%;
+    top: 5px;
+    color: #6D3501;
+}
+.outer-box img{
+    width: 240px;
+    height: 160px;
+    margin-top: 40px;
+    margin-left: 5px;
 }
 .veg-box button{
     border-radius: 10px;
     background-color: #6D3501;
-    color: white;
+    color: var(--white-color);
     font-family: Inter;
     font-weight: 700;
     font-style: Bold;
     font-size: 18px;
     min-width: 253px;
-    padding: 12px 0px;
+    padding: 10px 0px;
     border: none;
+    margin-top: 30px;
+}
+.veg-name-txt{
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    min-width: 253px;
+    margin-top: 20px;
+}
+.veg-name-txt :first-child{
+    font-family: var(--inter-font);
+    font-weight: 300;
+    font-style: Light;
+    font-size: 12px;
+}
+.veg-name-txt :nth-child(2){
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    font-family: "Niramit", sans-serif;
+}
+.icon-time{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    position: relative;
+    left: 30%;
+    top: 5px;
+}
+.icon-time i{
+    background-color: #046F0A;
+    color: var(--white-color);
+    height: 16px;
+    width: 16px;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+.icon-time p{
+    font-family: var(--inter-font);
+    font-weight: 500;
+    font-style: bold;
+    font-size: 16px;
+    color: #6D3501;
+}
+.select-price{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.select-price select{
+    width: 253px;
+    padding: 7px 22px;
+    border-radius: 5px;
+    font-family: var(--inter-font);
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+}
+.select-price p{
+    font-family: var(--inter-font);
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 22px;
+}
+.product-section .explore-more{
+    font-family: var(--inter-font);
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 31px;
+    text-align: center;
+    padding-top: 50px;
+}
+.product-section .line{
+    width: 90px;
+    border-bottom: 2px solid black;
+    margin: auto;
+    padding-top: 5px;
 }
 /************************************ Tablet Responsive ****************************************/
 @media only screen and (min-width:601px) and (max-width:900px) {
@@ -500,6 +607,107 @@ nav{
 .categories-name .names{
     font-size: 18px;
     padding: 10px;
+}
+/**************************** Tablet Product Section  *****************************8*/
+.product-section{
+    margin-top: 20px;
+    padding: 50px 20px;
+}
+.overall-product{
+    gap: 20px;
+}
+.product-txt{
+    gap: 8px;
+}
+.product-txt :first-child{
+    font-size: 15px;
+}
+.product-txt :nth-child(2){
+    font-size: 25px;
+}
+.product-txt :last-child{
+    font-size: 15px;
+    max-width: 415px;
+    width: 100%;
+}
+.vegies{
+     grid-template-columns: auto auto;
+}
+.vegies .veg-box{
+    width: 219.93px;
+    height: 407.81px;
+    padding: 20px 0px;
+}
+.vegies .outer-box{
+    height: 183.42px;
+    width: 196.63px;
+}
+.outer-box p{
+    border-top-left-radius: 20px;
+    font-size: 13.99px;
+    padding: 3px 12px;
+}
+.outer-box i{
+    font-size: 17px;
+    right: 8%;
+    top: 5px;
+}
+.outer-box img{
+    width: 180px;
+    height: 115px;
+    margin-top: 40px;
+    margin-left: 5px;
+}
+.veg-name-txt{
+    min-width: 180px;
+    margin-top: 10px;
+}
+.veg-name-txt :first-child{
+    font-size: 14px;
+}
+.veg-name-txt :nth-child(2){
+    font-size: 19px;
+}
+.icon-time{
+    gap: 2px;
+    left: 28%;
+}
+.icon-time i{
+    height: 11px;
+    width: 11px;
+    font-size: 7px;
+}
+.icon-time p{
+    font-weight: 400;
+    font-style: regular;
+    font-size: 10px;
+}
+.select-price{
+    margin-top: 10px;
+    gap: 10px;
+}
+.select-price select{
+    width: 180px;
+    padding: 3px 11px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.select-price p{
+    font-size: 19px;
+}
+.veg-box button{
+    border-radius: 7px;
+    font-size: 15px;
+    min-width: 180px;
+    padding: 7px 0px;
+    margin-top: 10px;
+}
+.product-section .explore-more{
+    font-size: 20px;
+    padding-top: 40px;
+}
+.product-section .line{
+    width: 70px;
 }
 }
 /***************************************** MOBILE Responsive *************************************/
