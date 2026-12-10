@@ -460,9 +460,64 @@ nav{
     width: 100%;
     height: 100%;
 }
-.farmer-reg :nth-child(2){
+.farmer-reg > :nth-child(2){
     width: 65%;
     background-color: #F5F5F5;
+}
+.farm-icon-txt{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+.farm-reg-btn{
+    width: 460px;
+}
+.farm-reg-btn > :first-child{
+    font-family: "Tiro Devanagari Sanskrit", serif;
+    font-weight: 400;
+    font-size: 40px;
+    color: #6D3501;
+}
+.farm-reg-btn > :nth-child(2){
+    font-family: var(--inter-font);
+    font-weight: 400;
+    font-size: 21px;
+    margin-top: 10px;
+    text-align: center;
+}
+.farm-reg-btn > :nth-child(3){
+    border-radius: 12px;
+    padding: 10px 24px;
+    background-color: #F27F13;
+    border: none;
+    color: #F5F5F5;
+    font-family: var(--inter-font);
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 17px;
+    margin-top: 25px;
+}
+.farm-reg-btn > :nth-child(3) i{
+    margin-left: 20px;
+    font-size: 22px;
+}
+.farm-img-txt img{
+    width: 205px;
+    height: 135px;
+}
+.farm-img-txt p{
+    background-color: #EB8704;
+    color: white;
+    border-radius: 15px;
+    padding: 5px 0px;
+    width: 192px;
+    text-align: center;
+    position: relative;
+    bottom: 4px;
+    font-family: Krona One;
+    font-weight: 400;
+    font-size: 15px;
 }
 /************************************* 300px to 900px ***************************************/
 @media only screen and (min-width:300px) and (max-width:900px) {
