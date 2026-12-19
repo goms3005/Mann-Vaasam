@@ -452,6 +452,7 @@ nav{
     min-height: 50vh;
     display: flex;
     margin-top: 20px;
+    background-color: #F5F5F5;
 }
 .farm-img{
     width: 35%;
@@ -515,7 +516,7 @@ nav{
     text-align: center;
     position: relative;
     bottom: 4px;
-    font-family: Krona One;
+    font-family: "Krona One", sans-serif;
     font-weight: 400;
     font-size: 15px;
 }
@@ -598,6 +599,47 @@ nav{
 }
 .product-section .line{
     width: 70px;
+}
+/**************************** Farm Register tablet and mobile ***********************/
+.farmer-reg{
+    min-height: 510px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0px;
+}
+.farmer-reg > :nth-child(2){
+    width: none;
+}
+.farm-icon-txt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.farm-img-txt img{
+    width: 140px;
+    height: 90px;
+}
+.farm-img-txt p{
+    border-radius: 15px;
+    padding: 5px 10px;
+    width: 120px;
+    bottom: 4px;
+    left: 10px;
+    font-size: 9px;
+}
+.farm-reg-btn > :nth-child(3){
+    border-radius: 10px;
+    padding: 7px 10px;
+    font-size: 14px;
+    margin-top: 15px;
+}
+.farm-reg-btn > :nth-child(3) i{
+    margin-left: 10px;
+    font-size: 18px;
 }
 }
 /************************************ Tablet Responsive ****************************************/
@@ -778,6 +820,22 @@ nav{
     font-size: 20px;
     padding-top: 40px;
 }
+/****************************** Farmer Register Tablet Section ******************************/
+.farm-img{
+    width: 326px;
+    height: 228px;
+}
+.farm-reg-btn{
+    width: 300px;
+    text-align: center;
+}
+.farm-reg-btn > :first-child{
+    font-size: 26px;
+}
+.farm-reg-btn > :nth-child(2){
+    font-size: 18px;
+    margin-top: 5px;
+}
 }
 /***************************************** MOBILE Responsive *************************************/
 
@@ -933,5 +991,21 @@ nav{
 .product-section .explore-more{
     font-size: 17px;
     padding-top: 40px;
+}
+/**************************** Farmer Register Mobile Section ***************************/
+.farm-img{
+    width: 270px;
+    height: 220px;
+}
+.farm-reg-btn{
+    width: 270px;
+    text-align: center;
+}
+.farm-reg-btn > :first-child{
+    font-size: 22px;
+}
+.farm-reg-btn > :nth-child(2){
+    font-size: 16px;
+    margin-top: 5px;
 }
 }
